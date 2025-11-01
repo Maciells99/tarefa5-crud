@@ -1,0 +1,12 @@
+{
+  "name": "tarefa5-crud",
+  "version": "1.0.0",
+  "description": "CRUD simples com Node.js e Express para a Tarefa 5 de Desenvolvimento Web II",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
